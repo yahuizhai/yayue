@@ -6,7 +6,7 @@
 <meta name="format-detection" content="telephone=no,email=no">
 <title>大大辉儿 &amp; 小小悦儿｜我们官宣啦</title>
 <meta name="description" content="大大辉儿与小小悦儿的恋爱官宣：自 2026.10.19 在一起，2026.11.29 我们官宣啦。以爱之名，共赴余生。">
-<meta name="theme-color" content="#f6f0e6">
+<meta name="theme-color" content="#edf3f7">
 <meta property="og:type" content="website">
 <meta property="og:title" content="大大辉儿 &amp; 小小悦儿｜我们官宣啦">
 <meta property="og:description" content="自 2026.10.19 起，以爱之名，共赴余生。2026.11.29，我们官宣啦。">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://yahuizhai.github.io/yayue/share-cover.jpg">
 <link rel="canonical" href="https://yahuizhai.github.io/yayue/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23641b24'/%3E%3Cpath d='M50 78C25 61 17 46 24 34c6-9 20-9 26 2 6-11 20-11 26-2 7 12-1 27-26 44Z' fill='%23f6f0e6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%231d3144'/%3E%3Cpath d='M50 78C25 61 17 46 24 34c6-9 20-9 26 2 6-11 20-11 26-2 7 12-1 27-26 44Z' fill='%23f3dce3'/%3E%3C/svg%3E">
 <script>document.documentElement.classList.add('js');</script>
 <style>
 /* =========================================================
@@ -1373,6 +1373,206 @@ body.modal-open{overflow:hidden}
   .vow .watermark{display:none}
   .note-card,.wish-card,.certificate{break-inside:avoid}
 }
+
+/* =========================================================
+   蓝粉主题 · Blue Hour
+   ========================================================= */
+:root{
+  --paper:#edf3f7;
+  --paper-2:#fafcfd;
+  --paper-3:#e7eef3;
+  --ink:#1f2c37;
+  --ink-soft:#56646f;
+  --rose:#9b5667;
+  --rose-deep:#1d3144;
+  --rose-soft:#d0aeb7;
+  --blush:#e9d5da;
+  --gold:#738da0;
+  --gold-soft:#bfd2de;
+  --line:rgba(31,44,55,.13);
+  --line-gold:rgba(115,141,160,.44);
+}
+body{background:var(--paper)}
+::selection{background:var(--rose);color:var(--paper-2)}
+
+/* 顶部导航 */
+.site-nav.is-scrolled{
+  background:rgba(237,243,247,.88);
+  border-bottom-color:rgba(31,44,55,.12);
+}
+.site-nav.is-on-dark{
+  background:rgba(25,45,62,.88);
+  border-bottom-color:rgba(237,243,247,.14);
+}
+.site-nav.is-on-dark .brand-mark{color:#f5f9fc}
+.site-nav.is-on-dark .brand-mark i{color:var(--gold-soft)}
+.site-nav.is-on-dark .brand-sub{color:rgba(237,243,247,.56);border-left-color:rgba(237,243,247,.2)}
+.site-nav.is-on-dark .nav-links a{color:rgba(237,243,247,.68)}
+.site-nav.is-on-dark .nav-links a:hover{color:#fff}
+.site-nav.is-on-dark .nav-links a::after{background:var(--gold-soft)}
+.site-nav.is-on-dark .nav-cta{color:#f5f9fc;border-color:rgba(237,243,247,.36);background:rgba(237,243,247,.03)}
+.site-nav.is-on-dark .nav-cta:hover{background:#f5f9fc;color:var(--rose-deep);border-color:#f5f9fc}
+.nav-cta{background:rgba(250,252,253,.35)}
+
+/* 首屏：粉紫暮光与蓝调夜色 */
+.hero::before{
+  background:
+    radial-gradient(ellipse 55% 62% at 82% 34%,rgba(213,181,193,.34),transparent 68%),
+    radial-gradient(ellipse 48% 55% at 7% 88%,rgba(202,218,232,.72),transparent 70%),
+    linear-gradient(180deg,var(--paper) 0%,#f1f6fa 68%,var(--paper) 100%);
+}
+.hero::after{border-color:rgba(115,141,160,.2)}
+.hero-art .halo{border-color:rgba(115,141,160,.34)}
+.hero-art .halo::before{border-color:rgba(155,86,103,.18)}
+.hero-art .halo::after{background:var(--gold)}
+.arch{
+  background:
+    radial-gradient(circle at 50% 28%,rgba(248,234,239,.28),transparent 43%),
+    linear-gradient(168deg,#d6b8c2 0%,#b995a4 28%,#83839d 55%,#40566e 80%,#1d3144 100%);
+  box-shadow:
+    0 40px 80px -46px rgba(20,40,56,.62),
+    0 10px 28px -18px rgba(31,44,55,.36);
+}
+.arch::before{border-color:rgba(246,237,241,.38)}
+.arch::after{
+  background:
+    linear-gradient(180deg,rgba(25,45,62,.02) 0%,transparent 40%,rgba(13,28,42,.34) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='.28'/%3E%3C/svg%3E");
+  mix-blend-mode:multiply;opacity:.4;
+}
+.sun{
+  background:radial-gradient(circle at 42% 35%,#fbf4f3 0%,#eddee2 54%,#d8c1c9 100%);
+  box-shadow:0 0 80px rgba(237,208,218,.55);
+}
+.sun::after{background:rgba(250,242,245,.52)}
+.birds path{stroke:rgba(244,238,241,.92)}
+.stars{color:rgba(247,235,240,.92)}
+.hill--back{background:#2d455b;opacity:.9}
+.hill--front{background:#15283a}
+.arch-mono{color:#f6eef1}
+.arch-mono i{color:var(--gold-soft)}
+.arch-kicker,.arch-sub{color:rgba(247,239,243,.7)}
+.arch-sub{border-top-color:rgba(247,239,243,.3)}
+.art-caption{
+  background:#fafcfd;
+  border-color:rgba(31,44,55,.12);
+  box-shadow:0 18px 45px -24px rgba(22,41,57,.42);
+}
+.art-caption small{color:var(--rose)}
+.tape{background:rgba(183,202,216,.52)}
+.seal-hero{
+  background:var(--rose);
+  color:#f9f0f3;
+  border-color:rgba(249,240,243,.55);
+}
+.seal-hero::before{border-color:rgba(249,240,243,.45)}
+.photo-stack .tape{background:rgba(183,202,216,.52)}
+
+/* 故事 */
+.story{background:linear-gradient(180deg,var(--paper) 0%,#f4f8fb 54%,var(--paper) 100%)}
+.polaroid{background:#fafcfd;border-color:rgba(31,44,55,.08)}
+.photo-art--him{
+  color:#cfdde8;
+  background:
+    radial-gradient(circle at 68% 22%,rgba(165,195,213,.26),transparent 36%),
+    linear-gradient(152deg,#324a5e 0%,#1e3041 48%,#132230 100%);
+}
+.photo-art--her{
+  color:#513a45;
+  background:
+    radial-gradient(circle at 35% 18%,rgba(255,251,252,.52),transparent 34%),
+    linear-gradient(152deg,#f0dbe1 0%,#e1c4cd 48%,#cba3b1 100%);
+}
+.stack-stamp{
+  background:rgba(250,252,253,.58);
+  border-color:rgba(155,86,103,.35);
+}
+.stack-stamp::before{border-color:rgba(155,86,103,.26)}
+.chapter-num{border-color:rgba(115,141,160,.44);color:var(--gold)}
+.pin-heart{background:var(--paper-2)}
+.photo-art::before{opacity:.22}
+
+/* 深色宣言：深海军蓝 */
+.vow{
+  background:var(--rose-deep);
+}
+.vow::before{
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 0%,rgba(155,113,130,.24),transparent 65%),
+    radial-gradient(ellipse 50% 50% at 9% 100%,rgba(10,24,37,.48),transparent 70%);
+}
+.vow .watermark{-webkit-text-stroke:1px rgba(237,243,247,.12)}
+.vow .kicker{color:rgba(237,243,247,.65)}
+.vow .kicker .num{color:var(--gold-soft)}
+.vow .kicker .rule{background:rgba(237,243,247,.3)}
+.vow blockquote .bracket{color:var(--gold-soft)}
+.vow-sub{color:var(--blush)}
+.vow-sign{color:rgba(237,243,247,.64)}
+.vow-sign .amp{color:var(--gold-soft)}
+.vow-seal{border-color:rgba(191,210,222,.55);color:var(--gold-soft)}
+.vow-seal::before{border-color:rgba(191,210,222,.3)}
+
+/* 三行情书 */
+.notes{background:var(--paper-3)}
+.notes::before{
+  background:
+    radial-gradient(ellipse 55% 40% at 50% 0%,rgba(250,252,253,.78),transparent 70%),
+    radial-gradient(ellipse 40% 50% at 100% 100%,rgba(208,174,183,.18),transparent 72%);
+}
+.note-card{background:var(--paper-2);border-color:rgba(31,44,55,.1)}
+.note-card:nth-child(2){background:#f4f8fb}
+.note-card:nth-child(3){background:#fbf5f7}
+.note-card:hover{border-color:rgba(155,86,103,.3);box-shadow:0 28px 60px -42px rgba(25,45,62,.5)}
+
+/* 余生清单 */
+.wish{background:linear-gradient(180deg,var(--paper) 0%,#f2f7fa 100%)}
+.wish-card{
+  border-color:rgba(31,44,55,.13);
+  box-shadow:0 34px 74px -50px rgba(25,45,62,.48);
+}
+.wish-card::before{border-color:rgba(115,141,160,.2)}
+.wish-note{border-top-color:rgba(31,44,55,.13)}
+
+/* 官宣日：蓝粉交界的柔光 */
+.day{
+  background:linear-gradient(180deg,#e8f0f5 0%,#e9e8f1 52%,#efdde4 100%);
+}
+.day::before{
+  background:
+    radial-gradient(ellipse 50% 42% at 52% 15%,rgba(255,251,252,.66),transparent 70%),
+    radial-gradient(ellipse 52% 48% at 100% 100%,rgba(115,141,160,.12),transparent 72%),
+    radial-gradient(ellipse 42% 38% at 7% 88%,rgba(208,174,183,.15),transparent 70%);
+}
+.day-watermark{-webkit-text-stroke:1px rgba(29,49,68,.1)}
+.certificate{
+  background:var(--paper-2);
+  border-color:rgba(115,141,160,.55);
+  box-shadow:0 44px 100px -58px rgba(23,43,60,.5),0 12px 35px -26px rgba(23,43,60,.24);
+}
+.certificate::before{border-color:rgba(115,141,160,.3)}
+
+/* 细节与浮层 */
+.marquee{border-top-color:rgba(191,210,222,.32);border-bottom-color:rgba(191,210,222,.32)}
+.display .accent::after{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 10' preserveAspectRatio='none'%3E%3Cpath d='M3 7C55 2 155 2 217 6' fill='none' stroke='%23738da0' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+}
+.footer::before{border-color:rgba(115,141,160,.2)}
+.footer-title .accent::after{background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.toast{border-color:rgba(191,210,222,.32)}
+.candy-dialog::backdrop{background:rgba(14,28,41,.72)}
+.dialog-card{border-color:rgba(115,141,160,.55)}
+.dialog-card::before{border-color:rgba(115,141,160,.28)}
+.dialog-close:hover{background:rgba(31,44,55,.07)}
+.wechat-hint{background:rgba(14,28,41,.72)}
+.wechat-hint-card{border-color:rgba(115,141,160,.5)}
+.wechat-hint-card::before{border-color:rgba(115,141,160,.25)}
+.petals{filter:saturate(.85)}
+.cert-sign-line{background:rgba(31,44,55,.18)}
+.wish-count,.note-foot,.wish-signature,.dialog-sign{color:var(--rose)}
+
+@media print{
+  .vow{background:#fff;color:var(--ink)}
+}
 </style>
 </head>
 <body id="top">
@@ -1769,10 +1969,10 @@ body.modal-open{overflow:hidden}
     <svg class="candy-art" viewBox="0 0 220 130" aria-hidden="true">
       <defs>
         <linearGradient id="candyBody" x1="66" y1="35" x2="157" y2="94" gradientUnits="userSpaceOnUse">
-          <stop stop-color="#bd5360"/><stop offset=".52" stop-color="#a53240"/><stop offset="1" stop-color="#791f2b"/>
+          <stop stop-color="#c97f91"/><stop offset=".52" stop-color="#b45f77"/><stop offset="1" stop-color="#8f4258"/>
         </linearGradient>
         <linearGradient id="candyWrap" x1="23" y1="20" x2="70" y2="98" gradientUnits="userSpaceOnUse">
-          <stop stop-color="#cf7b80"/><stop offset="1" stop-color="#8d2733"/>
+          <stop stop-color="#a9bfd0"/><stop offset="1" stop-color="#7f9bae"/>
         </linearGradient>
       </defs>
       <g transform="rotate(-5 110 65)">
@@ -1786,7 +1986,7 @@ body.modal-open{overflow:hidden}
         <path d="M110 81c-14-10-21-19-15-27 4-6 12-5 15 1 3-6 11-7 15-1 6 8-1 17-15 27Z" fill="#f6e8d6"/>
         <circle cx="96" cy="40" r="3" fill="#f6e8d6" opacity=".65"/>
       </g>
-      <g fill="none" stroke="#b08a52" stroke-linecap="round">
+      <g fill="none" stroke="#bfd2de" stroke-linecap="round">
         <path d="M30 47v12M24 53h12" opacity=".65"/>
         <path d="M190 88v9M185.5 92.5h9" opacity=".55"/>
         <path d="M198 30v7M194.5 33.5h7" opacity=".45"/>
@@ -2157,7 +2357,7 @@ body.modal-open{overflow:hidden}
     var rafId = null;
     var lastTime = 0;
     var running = true;
-    var colors = ['#c9847a', '#d9a69f', '#b08a52', '#9d3542', '#e4c2b3'];
+    var colors = ['#c68c9b', '#d9b7c0', '#7f9caf', '#a9bfd0', '#e2ccd4'];
 
     function rand(min, max) { return min + Math.random() * (max - min); }
     function makePetal(initial) {
@@ -2260,7 +2460,7 @@ body.modal-open{overflow:hidden}
         var speed = rand(3.2, 11.5);
         var size = rand(3.5, 9.5);
         var color = colors[Math.floor(Math.random() * colors.length)];
-        if (Math.random() > 0.72) color = '#d9bc8b';
+        if (Math.random() > 0.72) color = '#bfd2de';
         confetti.push({
           x: x + rand(-10, 10),
           y: y + rand(-10, 10),
