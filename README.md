@@ -3,7 +3,7 @@
 一个可以直接打开、也可以直接分享的单文件网页。
 没有外部图片、字体或第三方依赖，断网也能完整显示。
 
-**在线地址：<https://yahuizhai.github.io/guanxuan/>**
+**在线地址：<https://yahuizhai.github.io/yayue/>**
 
 手机微信里直接打开链接即可；分享时点右上角 `···` 发给朋友或朋友圈。
 
@@ -53,9 +53,9 @@ var LOVE = {
 
 当前已发布在 GitHub Pages：
 
-<https://yahuizhai.github.io/guanxuan/>
+<https://yahuizhai.github.io/yayue/>
 
-GitHub 仓库：<https://github.com/yahuizhai/guanxuan>
+GitHub 仓库：<https://github.com/yahuizhai/yayue>
 
 以后修改了 `index.html`，在 `guanxuan` 文件夹里依次执行：
 
